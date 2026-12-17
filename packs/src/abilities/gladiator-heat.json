@@ -24,7 +24,7 @@
       "style": "counter",
       "name": "Heat",
       "valueFrom": "formula",
-      "maxFormula": "5*@level",
+      "maxFormula": "ceil(5*@level/2)",
       "maxFlat": 0,
       "rechargeOn": "short",
       "rechargeStyle": "set",
